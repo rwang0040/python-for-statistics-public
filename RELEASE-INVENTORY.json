@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "6edca990960f89ead7a88fae09961a5e29f4f89f",
-  "sourceDirty": false,
-  "generatedAt": "2026-11-23T06:09:23.107473Z",
+  "sourceCommit": "1ad08d918bca1b7e0c334f163dad7691de29baf2",
+  "sourceDirty": true,
+  "generatedAt": "2026-11-29T14:22:05.050857Z",
   "fileCount": 2070,
   "files": [
     {
@@ -6628,13 +6628,13 @@
     },
     {
       "path": "lecture/chapter4/chapter4c.html",
-      "size": 69178,
-      "sha256": "1abd335a49bb8b3ae1c71c8539ef5857bb5a630e6451878536490e17bc2e197e"
+      "size": 70647,
+      "sha256": "bde571917ea30f9878021c1f23d7e36782c11d40825ad0820504170b96316354"
     },
     {
       "path": "lecture/chapter4/chapter4c.qmd",
-      "size": 11773,
-      "sha256": "de1afc7eeb79b18e54960712a00f24da093e969719fdfeb5d018b88c44c96133"
+      "size": 12533,
+      "sha256": "a940312f4ebd8214833f503b112d7f91eb6b94bf52b66f6ecebcffafbe9cc7b8"
     },
     {
       "path": "lecture/chapter4/chapter4c_files/libs/clipboard/clipboard.min.js",
@@ -7238,8 +7238,8 @@
     },
     {
       "path": "lecture/chapter4/chapter4c_inclass.ipynb",
-      "size": 17459,
-      "sha256": "4e915845cd2ea0538f0f8db363a11bfd6b80b4acc5dc26176a8bf772bab7a0eb"
+      "size": 18661,
+      "sha256": "7a148f766d87ac5a6af780be13196ede64bf7aaeec5fedda1de257143c781269"
     },
     {
       "path": "lecture/chapter4/chapter4d.html",

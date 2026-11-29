@@ -123,14 +123,15 @@ print(gender_mean)
 ## 常见聚合函数
 
 * `mean()`：均值
-* `count()`：非缺失数量
+* `size()`：组内总行数
+* `count()`：指定列的非缺失数量
 * `sum()`：总和
 * `median()`：中位数
 * `std()`：标准差
 
 ::: {.callout-note}
 ### 样本量口径
-分组汇总时要区分“这一组有多少行”和“某个变量有多少个有效值”。例如 `name` 的 `count` 更接近行数，`python_score` 的 `count` 表示成绩非缺失的样本量。
+用 `size` 统计组内所有记录，用成绩列的 `count` 统计有效成绩数。命名聚合中的 `("name", "size")` 仍会计入姓名缺失的行。
 :::
 
 ```{pyodide}
@@ -174,7 +175,7 @@ practice_df["python_score"] = pd.to_numeric(practice_df["python_score"], errors=
 ```{pyodide}
 #| edit: true
 summary = df.groupby("gender_clean").agg(
-    n_rows=("name", "count"),
+    n_rows=("name", "size"),
     n_valid_score=("python_score", "count"),
     mean_score=("python_score", "mean"),
     mean_hours=("study_hours", "mean"),
@@ -211,7 +212,8 @@ print(df["age_group"].value_counts(dropna=False))
 ## `pd.crosstab()`
 
 * 交叉表用于观察两个分类变量的组合分布。
-* 例如：不同性别在不同年龄组中的人数。
+* 下例以年龄组为行、性别为列，单元格是该组合的记录数。
+* 交叉表默认略过分组字段缺失的记录。原表有 21 行，其中 2 行的年龄无法分组，所以表中频数合计为 19。
 
 ```{pyodide}
 #| edit: true
@@ -221,7 +223,7 @@ print(age_gender_table)
 
 ## 小结任务 2
 
-生成 `major` 与 `gender_clean` 的交叉表。
+输出交叉表 `table`。行是专业 `major`，列是清洗后的性别 `gender_clean`，格内是对应组合的记录数。
 
 ```{pyodide}
 #| edit: true
@@ -257,7 +259,7 @@ print(pivot_score)
 ## 透视表不只算均值
 
 * `aggfunc` 可以换成其他聚合函数。
-* 例如统计每个组合里的样本量。
+* 下例用 `aggfunc="count"` 统计各年龄组和性别组合中 `name` 非缺失的记录数。本例姓名齐全，因此该计数等于对应组合的总行数。
 
 ```{pyodide}
 #| edit: true
@@ -275,7 +277,7 @@ print(pivot_count)
 
 ## 小结任务 3
 
-用透视表查看不同 `major` 和 `gender_clean` 组合下的平均 `study_hours`。
+输出透视表 `pivot`。行是专业 `major`，列是清洗后的性别 `gender_clean`，格内是该组合非缺失 `study_hours` 的均值。
 
 ```{pyodide}
 #| edit: true
@@ -321,12 +323,13 @@ print(long_df)
 ## 宽表和长表各有用途
 
 * 宽表适合人工查看多个变量。
-* 长表适合按变量类型继续分组、汇总或作图。
+* 长表适合按 `measure` 区分测量项，再继续分组、汇总或作图。
+* 成绩的单位是分，学习时长的单位是小时。对 `value` 求均值时，应先筛选某个测量项，或按 `measure` 分开汇总。
 * 当前先掌握最基本的宽表、长表识别与转换。
 
 ## 小结任务 4
 
-把 `name`、`major`、`python_score`、`study_hours` 整理成长表。
+保留 `name` 和 `major` 作为标识列，展开 `python_score` 和 `study_hours`。结果保存为 `long`，列依次为 `name`、`major`、`measure`（原变量名）、`value`（原数值）。输出前 5 行。
 
 ```{pyodide}
 #| edit: true
@@ -365,7 +368,7 @@ df["age_group"] = pd.cut(
 )
 
 summary = df.groupby(["gender_clean", "age_group"], observed=True).agg(
-    n_rows=("name", "count"),
+    n_rows=("name", "size"),
     n_valid_score=("python_score", "count"),
     mean_score=("python_score", "mean"),
     mean_hours=("study_hours", "mean")
@@ -398,7 +401,7 @@ print(long_summary.head())
 
 ## 练习 1：分组汇总
 
-按 `major` 和 `gender_clean` 分组，计算行数、有效成绩样本量、平均学习时长和平均成绩。
+清洗性别并转换成绩和学习时长的数值类型。按 `major` 和 `gender_clean` 分组，输出总行数 `n_rows`、有效成绩数 `n_valid_score`、平均学习时长 `mean_hours` 和平均成绩 `mean_score`。将两个分组字段保留为普通列。
 
 ```{pyodide}
 #| edit: true
@@ -409,10 +412,10 @@ df = pd.read_csv("./data/survey_extended.csv")
 
 ## 练习 2：交叉表与透视表
 
-生成：
+先清洗性别并将 `python_score` 转为数值，再输出两张表。
 
-* `city` 与 `gender_clean` 的交叉表
-* `city` 与 `major` 组合下的平均 Python 成绩透视表
+* 交叉表 `city_gender` 以城市 `city` 为行、清洗后的性别 `gender_clean` 为列，格内是记录数。
+* 透视表 `city_major_score` 以城市 `city` 为行、专业 `major` 为列，格内是非缺失 Python 成绩的均值。
 
 ```{pyodide}
 #| edit: true
@@ -423,7 +426,7 @@ df = pd.read_csv("./data/survey_extended.csv")
 
 ## 练习 3：宽表转长表
 
-选择 `name`、`python_score`、`study_hours` 三列，把后两列整理成长表。
+保留 `name` 作为标识列，展开 `python_score` 和 `study_hours`。结果保存为 `long`，包含 `name`、`measure`（原变量名）、`value`（原数值）三列。输出前 5 行。
 
 ```{pyodide}
 #| edit: true

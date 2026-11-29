@@ -264,7 +264,8 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZ2VuZGVyX21lYW4gPSBkZi5n
 <h2>常见聚合函数</h2>
 <ul>
 <li><code>mean()</code>：均值</li>
-<li><code>count()</code>：非缺失数量</li>
+<li><code>size()</code>：组内总行数</li>
+<li><code>count()</code>：指定列的非缺失数量</li>
 <li><code>sum()</code>：总和</li>
 <li><code>median()</code>：中位数</li>
 <li><code>std()</code>：标准差</li>
@@ -278,7 +279,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZ2VuZGVyX21lYW4gPSBkZi5n
 <p><strong>样本量口径</strong></p>
 </div>
 <div class="callout-content">
-<p>分组汇总时要区分“这一组有多少行”和“某个变量有多少个有效值”。例如 <code>name</code> 的 <code>count</code> 更接近行数，<code>python_score</code> 的 <code>count</code> 表示成绩非缺失的样本量。</p>
+<p>用 <code>size</code> 统计组内所有记录，用成绩列的 <code>count</code> 统计有效成绩数。命名聚合中的 <code>("name", "size")</code> 仍会计入姓名缺失的行。</p>
 </div>
 </div>
 </div>
@@ -334,7 +335,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicHJhY3RpY2VfZGYgPSBwZC5y
 
 </div>
 <script type="pyodide-7-contents">
-eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoic3VtbWFyeSA9IGRmLmdyb3VwYnkoXCJnZW5kZXJfY2xlYW5cIikuYWdnKFxuICAgIG5fcm93cz0oXCJuYW1lXCIsIFwiY291bnRcIiksXG4gICAgbl92YWxpZF9zY29yZT0oXCJweXRob25fc2NvcmVcIiwgXCJjb3VudFwiKSxcbiAgICBtZWFuX3Njb3JlPShcInB5dGhvbl9zY29yZVwiLCBcIm1lYW5cIiksXG4gICAgbWVhbl9ob3Vycz0oXCJzdHVkeV9ob3Vyc1wiLCBcIm1lYW5cIiksXG4gICAgc2NvcmVfc2Q9KFwicHl0aG9uX3Njb3JlXCIsIFwic3RkXCIpXG4pXG5cbnByaW50KHN1bW1hcnkpIn0=
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoic3VtbWFyeSA9IGRmLmdyb3VwYnkoXCJnZW5kZXJfY2xlYW5cIikuYWdnKFxuICAgIG5fcm93cz0oXCJuYW1lXCIsIFwic2l6ZVwiKSxcbiAgICBuX3ZhbGlkX3Njb3JlPShcInB5dGhvbl9zY29yZVwiLCBcImNvdW50XCIpLFxuICAgIG1lYW5fc2NvcmU9KFwicHl0aG9uX3Njb3JlXCIsIFwibWVhblwiKSxcbiAgICBtZWFuX2hvdXJzPShcInN0dWR5X2hvdXJzXCIsIFwibWVhblwiKSxcbiAgICBzY29yZV9zZD0oXCJweXRob25fc2NvcmVcIiwgXCJzdGRcIilcbilcblxucHJpbnQoc3VtbWFyeSkifQ==
 </script>
 </div>
 </section>
@@ -377,7 +378,8 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicHJpbnQoZGZbXCJnZW5kZXJf
 <h2><code>pd.crosstab()</code></h2>
 <ul>
 <li>交叉表用于观察两个分类变量的组合分布。</li>
-<li>例如：不同性别在不同年龄组中的人数。</li>
+<li>下例以年龄组为行、性别为列，单元格是该组合的记录数。</li>
+<li>交叉表默认略过分组字段缺失的记录。原表有 21 行，其中 2 行的年龄无法分组，所以表中频数合计为 19。</li>
 </ul>
 <div>
 <div id="pyodide-10" class="exercise-cell">
@@ -390,7 +392,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiYWdlX2dlbmRlcl90YWJsZSA9
 </section>
 <section id="小结任务-2" class="slide level2">
 <h2>小结任务 2</h2>
-<p>生成 <code>major</code> 与 <code>gender_clean</code> 的交叉表。</p>
+<p>输出交叉表 <code>table</code>。行是专业 <code>major</code>，列是清洗后的性别 <code>gender_clean</code>，格内是对应组合的记录数。</p>
 <div>
 <div id="pyodide-11" class="exercise-cell">
 
@@ -425,7 +427,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicGl2b3Rfc2NvcmUgPSBwZC5w
 <h2>透视表不只算均值</h2>
 <ul>
 <li><code>aggfunc</code> 可以换成其他聚合函数。</li>
-<li>例如统计每个组合里的样本量。</li>
+<li>下例用 <code>aggfunc="count"</code> 统计各年龄组和性别组合中 <code>name</code> 非缺失的记录数。本例姓名齐全，因此该计数等于对应组合的总行数。</li>
 </ul>
 <div>
 <div id="pyodide-13" class="exercise-cell">
@@ -438,7 +440,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicGl2b3RfY291bnQgPSBwZC5w
 </section>
 <section id="小结任务-3" class="slide level2">
 <h2>小结任务 3</h2>
-<p>用透视表查看不同 <code>major</code> 和 <code>gender_clean</code> 组合下的平均 <code>study_hours</code>。</p>
+<p>输出透视表 <code>pivot</code>。行是专业 <code>major</code>，列是清洗后的性别 <code>gender_clean</code>，格内是该组合非缺失 <code>study_hours</code> 的均值。</p>
 <div>
 <div id="pyodide-14" class="exercise-cell">
 
@@ -488,13 +490,14 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoibG9uZ19kZiA9IHNjb3JlX2Rm
 <h2>宽表和长表各有用途</h2>
 <ul>
 <li>宽表适合人工查看多个变量。</li>
-<li>长表适合按变量类型继续分组、汇总或作图。</li>
+<li>长表适合按 <code>measure</code> 区分测量项，再继续分组、汇总或作图。</li>
+<li>成绩的单位是分，学习时长的单位是小时。对 <code>value</code> 求均值时，应先筛选某个测量项，或按 <code>measure</code> 分开汇总。</li>
 <li>当前先掌握最基本的宽表、长表识别与转换。</li>
 </ul>
 </section>
 <section id="小结任务-4" class="slide level2">
 <h2>小结任务 4</h2>
-<p>把 <code>name</code>、<code>major</code>、<code>python_score</code>、<code>study_hours</code> 整理成长表。</p>
+<p>保留 <code>name</code> 和 <code>major</code> 作为标识列，展开 <code>python_score</code> 和 <code>study_hours</code>。结果保存为 <code>long</code>，列依次为 <code>name</code>、<code>major</code>、<code>measure</code>（原变量名）、<code>value</code>（原数值）。输出前 5 行。</p>
 <div>
 <div id="pyodide-17" class="exercise-cell">
 
@@ -524,7 +527,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicHJhY3RpY2VfZGYgPSBwZC5y
 
 </div>
 <script type="pyodide-18-contents">
-eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGYgPSBwZC5yZWFkX2NzdihcIi4vZGF0YS9zdXJ2ZXlfZXh0ZW5kZWQuY3N2XCIpXG5cbmRmW1wiZ2VuZGVyX2NsZWFuXCJdID0gZGZbXCJnZW5kZXJcIl0uc3RyLnN0cmlwKCkuc3RyLmxvd2VyKClcbmRmW1wiYWdlXCJdID0gcGQudG9fbnVtZXJpYyhkZltcImFnZVwiXSwgZXJyb3JzPVwiY29lcmNlXCIpXG5kZltcInB5dGhvbl9zY29yZVwiXSA9IHBkLnRvX251bWVyaWMoZGZbXCJweXRob25fc2NvcmVcIl0sIGVycm9ycz1cImNvZXJjZVwiKVxuZGZbXCJzdHVkeV9ob3Vyc1wiXSA9IHBkLnRvX251bWVyaWMoZGZbXCJzdHVkeV9ob3Vyc1wiXSwgZXJyb3JzPVwiY29lcmNlXCIpXG5kZltcImFnZV9ncm91cFwiXSA9IHBkLmN1dChcbiAgICBkZltcImFnZVwiXSxcbiAgICBiaW5zPVswLCAxOCwgNjAsIDEyMF0sXG4gICAgbGFiZWxzPVtcIm1pbm9yXCIsIFwiYWR1bHRcIiwgXCJzZW5pb3JcIl0sXG4gICAgcmlnaHQ9RmFsc2Vcbilcblxuc3VtbWFyeSA9IGRmLmdyb3VwYnkoW1wiZ2VuZGVyX2NsZWFuXCIsIFwiYWdlX2dyb3VwXCJdLCBvYnNlcnZlZD1UcnVlKS5hZ2coXG4gICAgbl9yb3dzPShcIm5hbWVcIiwgXCJjb3VudFwiKSxcbiAgICBuX3ZhbGlkX3Njb3JlPShcInB5dGhvbl9zY29yZVwiLCBcImNvdW50XCIpLFxuICAgIG1lYW5fc2NvcmU9KFwicHl0aG9uX3Njb3JlXCIsIFwibWVhblwiKSxcbiAgICBtZWFuX2hvdXJzPShcInN0dWR5X2hvdXJzXCIsIFwibWVhblwiKVxuKS5yZXNldF9pbmRleCgpXG5cbnByaW50KHN1bW1hcnkpXG5cbnBpdm90ID0gcGQucGl2b3RfdGFibGUoXG4gICAgZGYsXG4gICAgdmFsdWVzPVwicHl0aG9uX3Njb3JlXCIsXG4gICAgaW5kZXg9XCJhZ2VfZ3JvdXBcIixcbiAgICBjb2x1bW5zPVwiZ2VuZGVyX2NsZWFuXCIsXG4gICAgYWdnZnVuYz1cIm1lYW5cIixcbiAgICBvYnNlcnZlZD1UcnVlXG4pXG5cbnByaW50KHBpdm90KVxuXG5sb25nX3N1bW1hcnkgPSBzdW1tYXJ5Lm1lbHQoXG4gICAgaWRfdmFycz1bXCJnZW5kZXJfY2xlYW5cIiwgXCJhZ2VfZ3JvdXBcIl0sXG4gICAgdmFsdWVfdmFycz1bXCJtZWFuX3Njb3JlXCIsIFwibWVhbl9ob3Vyc1wiXSxcbiAgICB2YXJfbmFtZT1cIm1lYXN1cmVcIixcbiAgICB2YWx1ZV9uYW1lPVwidmFsdWVcIlxuKVxuXG5wcmludChsb25nX3N1bW1hcnkuaGVhZCgpKSJ9
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGYgPSBwZC5yZWFkX2NzdihcIi4vZGF0YS9zdXJ2ZXlfZXh0ZW5kZWQuY3N2XCIpXG5cbmRmW1wiZ2VuZGVyX2NsZWFuXCJdID0gZGZbXCJnZW5kZXJcIl0uc3RyLnN0cmlwKCkuc3RyLmxvd2VyKClcbmRmW1wiYWdlXCJdID0gcGQudG9fbnVtZXJpYyhkZltcImFnZVwiXSwgZXJyb3JzPVwiY29lcmNlXCIpXG5kZltcInB5dGhvbl9zY29yZVwiXSA9IHBkLnRvX251bWVyaWMoZGZbXCJweXRob25fc2NvcmVcIl0sIGVycm9ycz1cImNvZXJjZVwiKVxuZGZbXCJzdHVkeV9ob3Vyc1wiXSA9IHBkLnRvX251bWVyaWMoZGZbXCJzdHVkeV9ob3Vyc1wiXSwgZXJyb3JzPVwiY29lcmNlXCIpXG5kZltcImFnZV9ncm91cFwiXSA9IHBkLmN1dChcbiAgICBkZltcImFnZVwiXSxcbiAgICBiaW5zPVswLCAxOCwgNjAsIDEyMF0sXG4gICAgbGFiZWxzPVtcIm1pbm9yXCIsIFwiYWR1bHRcIiwgXCJzZW5pb3JcIl0sXG4gICAgcmlnaHQ9RmFsc2Vcbilcblxuc3VtbWFyeSA9IGRmLmdyb3VwYnkoW1wiZ2VuZGVyX2NsZWFuXCIsIFwiYWdlX2dyb3VwXCJdLCBvYnNlcnZlZD1UcnVlKS5hZ2coXG4gICAgbl9yb3dzPShcIm5hbWVcIiwgXCJzaXplXCIpLFxuICAgIG5fdmFsaWRfc2NvcmU9KFwicHl0aG9uX3Njb3JlXCIsIFwiY291bnRcIiksXG4gICAgbWVhbl9zY29yZT0oXCJweXRob25fc2NvcmVcIiwgXCJtZWFuXCIpLFxuICAgIG1lYW5faG91cnM9KFwic3R1ZHlfaG91cnNcIiwgXCJtZWFuXCIpXG4pLnJlc2V0X2luZGV4KClcblxucHJpbnQoc3VtbWFyeSlcblxucGl2b3QgPSBwZC5waXZvdF90YWJsZShcbiAgICBkZixcbiAgICB2YWx1ZXM9XCJweXRob25fc2NvcmVcIixcbiAgICBpbmRleD1cImFnZV9ncm91cFwiLFxuICAgIGNvbHVtbnM9XCJnZW5kZXJfY2xlYW5cIixcbiAgICBhZ2dmdW5jPVwibWVhblwiLFxuICAgIG9ic2VydmVkPVRydWVcbilcblxucHJpbnQocGl2b3QpXG5cbmxvbmdfc3VtbWFyeSA9IHN1bW1hcnkubWVsdChcbiAgICBpZF92YXJzPVtcImdlbmRlcl9jbGVhblwiLCBcImFnZV9ncm91cFwiXSxcbiAgICB2YWx1ZV92YXJzPVtcIm1lYW5fc2NvcmVcIiwgXCJtZWFuX2hvdXJzXCJdLFxuICAgIHZhcl9uYW1lPVwibWVhc3VyZVwiLFxuICAgIHZhbHVlX25hbWU9XCJ2YWx1ZVwiXG4pXG5cbnByaW50KGxvbmdfc3VtbWFyeS5oZWFkKCkpIn0=
 </script>
 </div>
 </section></section>
@@ -535,7 +538,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGYgPSBwZC5yZWFkX2Nzdihc
 </section>
 <section id="练习-1分组汇总" class="slide level2">
 <h2>练习 1：分组汇总</h2>
-<p>按 <code>major</code> 和 <code>gender_clean</code> 分组，计算行数、有效成绩样本量、平均学习时长和平均成绩。</p>
+<p>清洗性别并转换成绩和学习时长的数值类型。按 <code>major</code> 和 <code>gender_clean</code> 分组，输出总行数 <code>n_rows</code>、有效成绩数 <code>n_valid_score</code>、平均学习时长 <code>mean_hours</code> 和平均成绩 <code>mean_score</code>。将两个分组字段保留为普通列。</p>
 <div>
 <div id="pyodide-19" class="exercise-cell">
 
@@ -547,10 +550,10 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGYgPSBwZC5yZWFkX2Nzdihc
 </section>
 <section id="练习-2交叉表与透视表" class="slide level2">
 <h2>练习 2：交叉表与透视表</h2>
-<p>生成：</p>
+<p>先清洗性别并将 <code>python_score</code> 转为数值，再输出两张表。</p>
 <ul>
-<li><code>city</code> 与 <code>gender_clean</code> 的交叉表</li>
-<li><code>city</code> 与 <code>major</code> 组合下的平均 Python 成绩透视表</li>
+<li>交叉表 <code>city_gender</code> 以城市 <code>city</code> 为行、清洗后的性别 <code>gender_clean</code> 为列，格内是记录数。</li>
+<li>透视表 <code>city_major_score</code> 以城市 <code>city</code> 为行、专业 <code>major</code> 为列，格内是非缺失 Python 成绩的均值。</li>
 </ul>
 <div>
 <div id="pyodide-20" class="exercise-cell">
@@ -563,7 +566,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGYgPSBwZC5yZWFkX2Nzdihc
 </section>
 <section id="练习-3宽表转长表" class="slide level2">
 <h2>练习 3：宽表转长表</h2>
-<p>选择 <code>name</code>、<code>python_score</code>、<code>study_hours</code> 三列，把后两列整理成长表。</p>
+<p>保留 <code>name</code> 作为标识列，展开 <code>python_score</code> 和 <code>study_hours</code>。结果保存为 <code>long</code>，包含 <code>name</code>、<code>measure</code>（原变量名）、<code>value</code>（原数值）三列。输出前 5 行。</p>
 <div>
 <div id="pyodide-21" class="exercise-cell">
 
