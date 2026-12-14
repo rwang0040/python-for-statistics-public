@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "b3db415c3b1172646a766001ad2268a7557a693f",
-  "sourceDirty": true,
-  "generatedAt": "2026-12-07T07:34:55.917791Z",
+  "sourceCommit": "2ada301fdc1ce729a9ddc5bcb72377e5b42164a4",
+  "sourceDirty": false,
+  "generatedAt": "2026-12-14T07:43:01.885027Z",
   "fileCount": 2070,
   "files": [
     {
@@ -323,33 +323,33 @@
     },
     {
       "path": "lab/applied-stat-64/chapter5/e13_inclass.ipynb",
-      "size": 15154,
-      "sha256": "5101a4627b3098a3e97a1bb03647ea10752f1e2f4847bd83c5ecdcd30e3045c7"
+      "size": 17838,
+      "sha256": "c499d0d11ac370ed68e3be2a047b2c9c74b22a652a6d81dc7087fc4fcbd718a1"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e13_prelab_card.html",
-      "size": 2556,
-      "sha256": "2179eabe2b0ea74ad61fc720917b49ba294fe956367a4e754422f3ee9a486c0a"
+      "size": 2757,
+      "sha256": "462c054f58615705432cfa30c2ff0d02014cc1f3fd4beee8663e820eb569c51c"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e13_prelab_card.md",
-      "size": 1293,
-      "sha256": "b8a11bf3f937bb89d96448a4ddb29720c36b6a78bb10b671fbd9d250286cdfd5"
+      "size": 1494,
+      "sha256": "868b91252922b175cd1652ef4223f7c5801a7a5e58babf579072101880dc5bf0"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_inclass.ipynb",
-      "size": 16939,
-      "sha256": "b966ad58d74f00f906cba8c79ca050fbba8f11ea4afea381f98caff80936feb2"
+      "size": 20402,
+      "sha256": "5a78cd32788835366eea04750193fb5f1360aca3ac242f6194fa9a77d53f6010"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_prelab_card.html",
-      "size": 2490,
-      "sha256": "8a29d26568c35b3a69859a1049fe8ba36faf992adefa62145ec1d1018148f291"
+      "size": 2687,
+      "sha256": "afbb550371a11e48c93f8a6e0b1942bb46feff7beb011b95f05c9bf6b4924dea"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_prelab_card.md",
-      "size": 1293,
-      "sha256": "62cf4227bd11902f64ec3375d7a3fefd0511a67546f57eb6b4e6ca0a23959027"
+      "size": 1490,
+      "sha256": "33c35cf5f7c1dd5e29a2743a8af58bd749f051e4ca0445753a7e946409a82aaf"
     },
     {
       "path": "lab/applied-stat-64/chapter6/e15_inclass.ipynb",
