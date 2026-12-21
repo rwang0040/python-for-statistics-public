@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "2ada301fdc1ce729a9ddc5bcb72377e5b42164a4",
+  "sourceCommit": "f3bb021428c0a60d29338b957812ed07145e9daa",
   "sourceDirty": false,
-  "generatedAt": "2026-12-14T07:43:01.885027Z",
+  "generatedAt": "2026-12-21T06:39:10.996612Z",
   "fileCount": 2070,
   "files": [
     {
@@ -338,8 +338,8 @@
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_inclass.ipynb",
-      "size": 20402,
-      "sha256": "5a78cd32788835366eea04750193fb5f1360aca3ac242f6194fa9a77d53f6010"
+      "size": 21650,
+      "sha256": "917aebfbb745bd9dd29b01f3208fab85e82ed1251d13c6b996826f170b9ef632"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_prelab_card.html",
