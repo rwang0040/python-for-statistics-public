@@ -19,7 +19,7 @@
 <p>适用实验：<code>e15_inclass.ipynb</code></p>
 <h2 id="开始前先确认">开始前先确认</h2>
 <ol type="1">
-<li>已确认 <code>lab/shared/analysis/student_analysis.csv</code> 存在。</li>
+<li>需要官方 <code>student_analysis.csv</code> 时，准备单元先查找仓库共享目录和当前工作目录。两处都没有时自动联网下载，核验通过后保存在当前工作目录。</li>
 <li>如需继续个人成果，已确认 E12 输出文件存在且核验通过。</li>
 <li>已复习 Chapter 6A 中独立两组、Welch t 检验、均值差、置信区间和 p 值。</li>
 <li>能说明观测独立性需要研究设计信息，不能只从 CSV 数值判断。</li>
@@ -34,7 +34,7 @@
 </ol>
 <h2 id="如果卡住了">如果卡住了</h2>
 <ol type="1">
-<li>先检查两组筛选结果的名称、人数和顺序。</li>
+<li>图表按 <code>regular</code>、<code>feedback</code> 排列，检验时先传入 <code>feedback</code> 组的成绩。</li>
 <li>均值差、置信区间或 t 统计量方向异常时，检查函数输入顺序。</li>
 <li>p 值只能与差异大小和区间一起解释，不能替代它们。</li>
 <li>个人成果核验失败时应先修正；需要继续时可把输入开关改为 <code>False</code>。</li>
@@ -43,7 +43,7 @@
 <ol type="1">
 <li>两组各为 80 名学生。</li>
 <li>差异方向始终为 <code>feedback - regular</code>。</li>
-<li>已导出 <code>e15_group_comparison.csv</code> 和分组图。</li>
+<li>任务 5 核验全部通过，已在 <code>e15_output</code> 中导出 <code>e15_group_comparison.csv</code> 和 <code>e15_group_distribution.png</code>。</li>
 <li>结论没有把统计显著写成实际重要或因果效果。</li>
 </ol>
 
