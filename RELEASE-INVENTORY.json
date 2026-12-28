@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "f3bb021428c0a60d29338b957812ed07145e9daa",
+  "sourceCommit": "f2a56aae520e29feb2c7a4b431c0d1ebb107e256",
   "sourceDirty": false,
-  "generatedAt": "2026-12-21T06:39:10.996612Z",
+  "generatedAt": "2026-12-28T07:17:59.433129Z",
   "fileCount": 2070,
   "files": [
     {
@@ -353,8 +353,8 @@
     },
     {
       "path": "lab/applied-stat-64/chapter6/e15_inclass.ipynb",
-      "size": 16453,
-      "sha256": "7468ec41fc71511ef621c005df536319f0c0346a05f66cea2e867b0e83c56137"
+      "size": 18199,
+      "sha256": "ae232d374f59880e0312063e32e29a4dd85b01ff91687d2c587052fc97b5b5aa"
     },
     {
       "path": "lab/applied-stat-64/chapter6/e15_prelab_card.html",
@@ -368,8 +368,8 @@
     },
     {
       "path": "lab/applied-stat-64/chapter6/e16_inclass.ipynb",
-      "size": 19130,
-      "sha256": "97c2ffa38e54c07254fed4b962030605e6a1da3bc9185bdc898427448afcb926"
+      "size": 20885,
+      "sha256": "e23389a31e6d106f5a8d2c1fecc6481e1e25a67575603d86d61bd822580d05e5"
     },
     {
       "path": "lab/applied-stat-64/chapter6/e16_prelab_card.html",
@@ -9738,13 +9738,13 @@
     },
     {
       "path": "lecture/chapter6/chapter6b.html",
-      "size": 63156,
-      "sha256": "a0f982f457200099c74cba6208a7e7e18e7d74caf21e06dbf42aab928c457063"
+      "size": 63153,
+      "sha256": "960c752e5be6f93aec128f32bce7f0984cf7705d376edd238bd51666ed89a92e"
     },
     {
       "path": "lecture/chapter6/chapter6b.qmd",
-      "size": 12261,
-      "sha256": "764704c7d2d0f76ad46d88d280352f10f484c7cbc2cdd2571acfe2f4773fc578"
+      "size": 12258,
+      "sha256": "73532f0ff5b4bed67b74cdd24dd94e315f214e030c11380f9bf3a8399e240abf"
     },
     {
       "path": "lecture/chapter6/chapter6b_files/libs/clipboard/clipboard.min.js",
@@ -10348,8 +10348,8 @@
     },
     {
       "path": "lecture/chapter6/chapter6b_inclass.ipynb",
-      "size": 16628,
-      "sha256": "0b227ed4ad53b62030d39011132bf684c678c1e88ea879d2aea8469b1bbbd54f"
+      "size": 16625,
+      "sha256": "d448ae8e2632991ae57a4bb73db3169396b912459cff689dc91c2b9843643e9a"
     },
     {
       "path": "lecture/chapter6/data/student_analysis.csv",
