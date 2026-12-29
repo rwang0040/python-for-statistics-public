@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "e8835fc0e4bd373ab476ca91f9aa52b806fb656c",
+  "sourceCommit": "3fc0f3f40ec328a51e650742aa18bd024427640a",
   "sourceDirty": false,
-  "generatedAt": "2026-12-28T07:27:22.987314Z",
+  "generatedAt": "2026-12-29T04:56:30.627588Z",
   "fileCount": 2070,
   "files": [
     {
@@ -368,18 +368,18 @@
     },
     {
       "path": "lab/applied-stat-64/chapter6/e16_inclass.ipynb",
-      "size": 20885,
-      "sha256": "e23389a31e6d106f5a8d2c1fecc6481e1e25a67575603d86d61bd822580d05e5"
+      "size": 27443,
+      "sha256": "ebcb533b08dce3814ffa3aba81b4fb40fda24886548402e44370912825d7c972"
     },
     {
       "path": "lab/applied-stat-64/chapter6/e16_prelab_card.html",
-      "size": 2435,
-      "sha256": "4b16dbb78e86b323f9bcc6e488fa20f3f10c48eae81bfd35a4d49ef2c2983fc3"
+      "size": 3209,
+      "sha256": "c89a1831e058b4f7b2306372b7a8b2887f4db760db7ada193fbe126dec5a95a6"
     },
     {
       "path": "lab/applied-stat-64/chapter6/e16_prelab_card.md",
-      "size": 1255,
-      "sha256": "a813d6bedcf5834bd39b0a261f3df44018257e92b9503aafe3ab9475cdad01a6"
+      "size": 1919,
+      "sha256": "c8751239e80e63f8122428f9cf4140fb578472658bf7d378246c34b3c4166f76"
     },
     {
       "path": "lab/shared/README.html",
