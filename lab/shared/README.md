@@ -43,7 +43,7 @@
 | E05：文本清洗 | `student_survey_raw.txt`，首次读取完整文本 | `e05_cleaned_records.json` → E06–E07 |
 | E06–E07：NumPy 分析 | 优先使用学生 E05 输出，缺少时使用官方检查点 | 数组化、筛选、缺失处理与二维汇总；不作为后续 Pandas 实验的文件输入 |
 | E09–E10：Pandas 审计与清洗 | 再次读取 `student_survey_raw.txt` | E09 形成数据审计，E10 产出 `e10_students_clean.csv` → E12 |
-| E11：纵向记录整理 | `learning_records_raw.csv` | 清洗、分组汇总、频数、交叉表与宽长表转换；产出 `e11_learning_records_clean.csv` → E12、E14 |
+| E11：纵向记录整理 | `learning_records_raw.csv` | 数据清洗、分组汇总、频数统计、列联表与宽长表转换；产出 `e11_learning_records_clean.csv` → E12、E14 |
 | E12：多表汇合 | E10 学生主表、E11 学习记录，以及 `project_scores_raw.csv`、`course_outcomes_raw.csv` | 合并、核验与导出 `e12_analysis_ready.csv`，形成第五、六章的分析入口 |
 | E13–E14：探索性分析 | E12 学生分析表；E14 另读 E11 轮次记录（均提供官方分析视图兜底） | 分布、分组比较、变量关系与轮次变化，为第六章的分析与解释作准备 |
 | E15：两组比较 | 学生分析表；缺少个人成果时使用官方分析视图 | Welch t 检验；产出 `e15_group_comparison.csv` → E16 |

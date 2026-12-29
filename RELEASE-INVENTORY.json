@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "fabe8ed5a2384922cef911780fc1404e5543cd6c",
+  "sourceCommit": "3402c83cc18d2bb11aac7532c97ee2d866b7b8bd",
   "sourceDirty": false,
-  "generatedAt": "2026-12-29T09:22:54.120145Z",
+  "generatedAt": "2026-12-29T09:41:06.057070Z",
   "fileCount": 2070,
   "files": [
     {
@@ -173,18 +173,18 @@
     },
     {
       "path": "lab/applied-stat-64/chapter2/e03_inclass.ipynb",
-      "size": 12412,
-      "sha256": "5bb486cc7efccb1b1912960e2541c82377f810ab8d857f259fede324df05f04a"
+      "size": 12851,
+      "sha256": "ec0d24481682f6a285574cf0cfe9141e7d344a12a03814179ba0cb76c79caca0"
     },
     {
       "path": "lab/applied-stat-64/chapter2/e03_prelab_card.html",
       "size": 2738,
-      "sha256": "8937240c9c4bb83cec9ae1afb99465f25fd28c286f0c9845d8ef3aa46f7506a2"
+      "sha256": "9674d651be220b92750c481693691023c79b51d3023d646524742f7eade2ce50"
     },
     {
       "path": "lab/applied-stat-64/chapter2/e03_prelab_card.md",
-      "size": 1450,
-      "sha256": "c41b1c8706c6e91fccfd6ed2247dd63e7655864f96538ef65ed6d9f726d8d964"
+      "size": 1480,
+      "sha256": "3786786c83cbd5921b29a0070eacb0f8af10b4525f92ccd6cfa8c3b6c04235e7"
     },
     {
       "path": "lab/applied-stat-64/chapter2/e04_inclass.ipynb",
@@ -194,12 +194,12 @@
     {
       "path": "lab/applied-stat-64/chapter2/e04_prelab_card.html",
       "size": 3310,
-      "sha256": "074d13568ff36a4250d83f970e5b8d938a1b38908150a15b0aa68cca1b17dad1"
+      "sha256": "34495a234debe40e05d6c469969291b8409084cf9b77ef49d416f7cc0bb5c585"
     },
     {
       "path": "lab/applied-stat-64/chapter2/e04_prelab_card.md",
       "size": 1984,
-      "sha256": "c8ab519e1e49e2927d577b00d19f8c37639e894cc624d79d15eefeccd10bab64"
+      "sha256": "9240216a52b30725e8c1519aee53dcc768f7d6a89e27274025cd5cb67e93e5d7"
     },
     {
       "path": "lab/applied-stat-64/chapter2/e05_inclass.ipynb",
@@ -218,8 +218,8 @@
     },
     {
       "path": "lab/applied-stat-64/chapter3/e06_inclass.ipynb",
-      "size": 16934,
-      "sha256": "cf530868f8ac06b994b3a2db0a2463d01fe5a52feac5f82a3e8ee082e730688b"
+      "size": 17400,
+      "sha256": "1b6aa68280388beed7a21a69e1ee5d9e9564838f3cfb4c459bd215c0bd862f15"
     },
     {
       "path": "lab/applied-stat-64/chapter3/e06_prelab_card.html",
@@ -238,13 +238,13 @@
     },
     {
       "path": "lab/applied-stat-64/chapter3/e07_prelab_card.html",
-      "size": 2944,
-      "sha256": "b27fc3528caac9d6b84098361c88809ceaee679ef4e32438e87fa98c316a9452"
+      "size": 2953,
+      "sha256": "19d0da192354b9c444ef4e6b81f3e88148413dee4b51766225c2037182d2cd8a"
     },
     {
       "path": "lab/applied-stat-64/chapter3/e07_prelab_card.md",
-      "size": 1674,
-      "sha256": "f4c5494d9952d7f2aae88ba8eae5a04dfebfacb8d812101248b92cb9b1479f2c"
+      "size": 1683,
+      "sha256": "a4b816bbf16a1c7dfcc45f27f707ef3297162f761378d10131fc7f6f61280167"
     },
     {
       "path": "lab/applied-stat-64/chapter3/e08_inclass.ipynb",
@@ -293,63 +293,63 @@
     },
     {
       "path": "lab/applied-stat-64/chapter4/e11_inclass.ipynb",
-      "size": 14744,
-      "sha256": "e7bb5cc7f962bc8f550e59d84916b109bf827d0f08fccdb18c8f0ae4245b391f"
+      "size": 14940,
+      "sha256": "43f2d95e8f2f1ef3e7f6198454cb262c9e6fc6c577a2139564c0a0af47652366"
     },
     {
       "path": "lab/applied-stat-64/chapter4/e11_prelab_card.html",
-      "size": 2558,
-      "sha256": "d2b16e664b5a4191e99114118dc767fee49640c417b2819b316925df40db6da0"
+      "size": 2665,
+      "sha256": "846ba196a108cf9bbd057ef5f6ce4c7a9713ddd67fa357272777f8a65019c175"
     },
     {
       "path": "lab/applied-stat-64/chapter4/e11_prelab_card.md",
-      "size": 1284,
-      "sha256": "084b6833aa0f3041e93cfffa82b822a750be5a25c519c1a26d1570cb94c11b40"
+      "size": 1380,
+      "sha256": "cbf102513e3993accbf9e9b6fedb9f1725be471a85d7557e5789310b59c71f92"
     },
     {
       "path": "lab/applied-stat-64/chapter4/e12_inclass.ipynb",
-      "size": 24447,
-      "sha256": "53d80cddc1e00f638f39d101abed90d64bf2f8921d4c398dd0b52ef986a5fac8"
+      "size": 24536,
+      "sha256": "601615e654c22ba983213bb366b81a137fc308e87dd5317d42b3b860cdae8db6"
     },
     {
       "path": "lab/applied-stat-64/chapter4/e12_prelab_card.html",
-      "size": 2788,
-      "sha256": "229d9652250a09c660e8393efa0544dd059c24e3d951caa6f116f91988397231"
+      "size": 2847,
+      "sha256": "4495695bbed6acb4fe801f627e549519af711ad995959cef965e6ade30749e0b"
     },
     {
       "path": "lab/applied-stat-64/chapter4/e12_prelab_card.md",
-      "size": 1503,
-      "sha256": "6c337d111cdbccd7a2efe55950a3f4d26585979d9899fe7e0f0e43142b76d698"
+      "size": 1617,
+      "sha256": "57022c4b2dff93fb3f4692a133a7d0c94e41cfc92d3caa0f71ad8e70d60cfc0e"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e13_inclass.ipynb",
-      "size": 17838,
-      "sha256": "c499d0d11ac370ed68e3be2a047b2c9c74b22a652a6d81dc7087fc4fcbd718a1"
+      "size": 17880,
+      "sha256": "c60852e81cae10b85e18d42408759e9ea2c767265b4c01a71aad50f6600ae37b"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e13_prelab_card.html",
-      "size": 2757,
-      "sha256": "462c054f58615705432cfa30c2ff0d02014cc1f3fd4beee8663e820eb569c51c"
+      "size": 2775,
+      "sha256": "53a49d93bbe62d77af5b0e42b12e5195e5ab98e17b73c0976b23e592c4869bd8"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e13_prelab_card.md",
-      "size": 1494,
-      "sha256": "868b91252922b175cd1652ef4223f7c5801a7a5e58babf579072101880dc5bf0"
+      "size": 1512,
+      "sha256": "b0cf374073dafa66b9bf59f9df84bf881c31c74a852dfee83fee28368a12841b"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_inclass.ipynb",
-      "size": 21650,
-      "sha256": "917aebfbb745bd9dd29b01f3208fab85e82ed1251d13c6b996826f170b9ef632"
+      "size": 21674,
+      "sha256": "c3632f96a31b34a5755ffc33f3604ccdb9efe414a8e749c9c6a03542adb8a218"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_prelab_card.html",
-      "size": 2687,
-      "sha256": "afbb550371a11e48c93f8a6e0b1942bb46feff7beb011b95f05c9bf6b4924dea"
+      "size": 2714,
+      "sha256": "b800f8c9a83a0ca4f83781a61b3d7afab81508f03027419f516b680a8099d265"
     },
     {
       "path": "lab/applied-stat-64/chapter5/e14_prelab_card.md",
-      "size": 1490,
-      "sha256": "33c35cf5f7c1dd5e29a2743a8af58bd749f051e4ca0445753a7e946409a82aaf"
+      "size": 1517,
+      "sha256": "f0d790dadda1264903cdfaed24a53c75563e2345a698a3f222d6432f8c72b919"
     },
     {
       "path": "lab/applied-stat-64/chapter6/e15_inclass.ipynb",
@@ -383,13 +383,13 @@
     },
     {
       "path": "lab/shared/README.html",
-      "size": 7071,
-      "sha256": "61e25ca7d6db591036a8e04ae8ab691d3684b3927a0e510b85a3d3a53dd3772b"
+      "size": 7083,
+      "sha256": "5430ecddb9ea37934f0bbc8e3a860eadf68935d505cd9478eb33cbeb40affbbe"
     },
     {
       "path": "lab/shared/README.md",
-      "size": 4923,
-      "sha256": "a67c2038079f4bebd68f5ca6a69252c9e200da0aad81894ccc756cc37d4e3c05"
+      "size": 4935,
+      "sha256": "0a87a709d3482339714b4d5b8ca398c88f72563c05e2c08cc1008f6c53cccbc9"
     },
     {
       "path": "lab/shared/analysis/e15_group_comparison.csv",
@@ -443,13 +443,13 @@
     },
     {
       "path": "lab/shared/data_dictionary.html",
-      "size": 11457,
-      "sha256": "a2200e2bc0ca430835ada9719f33d0d6eef7ff338d5ccd777d8ffc6a4bee5a87"
+      "size": 11486,
+      "sha256": "53f66292bc07d4e972ffd4b4fb7ad263d5062c866c8b6b3c911211093aaad343"
     },
     {
       "path": "lab/shared/data_dictionary.md",
-      "size": 6950,
-      "sha256": "2f1529b2131b19d1d26108fe61cf5c97f5883a2e842af0d4a371616c09b49f7e"
+      "size": 7071,
+      "sha256": "a15e53601f3aac63999a1733e9d3f51c7196bac4791be1b70bec8c3f8987599c"
     },
     {
       "path": "lab/shared/raw/course_outcomes_raw.csv",

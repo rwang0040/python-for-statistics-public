@@ -139,7 +139,7 @@
 </tr>
 </tbody>
 </table>
-<p>学生与轮次共同构成记录键，即 <code>student_id + wave</code>。原始文件含少量重复键、无效值和缺失值，清洗后每名学生保留 4 轮记录。</p>
+<p>原始文件中，少量学号与轮次的组合重复，还存在无效值和缺失值。清洗后每名学生保留 4 轮记录，学号 <code>student_id</code> 和轮次 <code>wave</code> 共同构成复合主键。</p>
 <h2 id="项目成绩表">项目成绩表</h2>
 <p>原始文件为 <code>raw/project_scores_raw.csv</code>，官方清洗结果为 <code>checkpoints/e12_project_scores_clean.csv</code>。</p>
 <table>
@@ -178,7 +178,7 @@
 </tr>
 </tbody>
 </table>
-<p>项目表故意缺少部分 <code>student_id + wave</code> 组合，且部分已提交项目的成绩为空。合并后应区分“没有匹配的项目记录”和“存在项目记录但成绩缺失”。</p>
+<p>项目表故意缺少部分学号与轮次的组合，且部分已提交项目的成绩为空。合并后应区分“没有匹配的项目记录”和“存在项目记录但成绩缺失”。</p>
 <h2 id="课程结果表">课程结果表</h2>
 <p>文件为 <code>raw/course_outcomes_raw.csv</code>，官方检查点为 <code>checkpoints/e12_course_outcomes_clean.csv</code>。</p>
 <table>

@@ -21,14 +21,14 @@
 <ol type="1">
 <li>如需继续个人成果，已确认 E10 和 E11 输出文件存在。</li>
 <li>知道官方输入的查找顺序是仓库检查点 → 当前工作目录的 <code>_official.csv</code> 副本 → 联网下载。项目成绩和课程结果表也可在本地缺失时下载。</li>
-<li>已复习 Chapter 4D 中的主键、<code>concat()</code>、<code>merge()</code>、<code>inner</code> 和 <code>left</code>。</li>
-<li>能说明单键与 <code>student_id + wave</code> 复合主键的区别。</li>
+<li>已复习 Chapter 4D 中的主键、纵向拼接、内连接和左连接。</li>
+<li>能说明单键合并与多键合并的区别，并解释为什么匹配项目成绩时需要同时使用 <code>student_id</code> 和 <code>wave</code>。</li>
 </ol>
 <h2 id="本次实验要完成什么">本次实验要完成什么</h2>
 <ol type="1">
 <li>纵向拼接同结构记录并核验主键。</li>
 <li>整理项目成绩表。</li>
-<li>使用复合主键合并并区分两类缺失。</li>
+<li>按学号和轮次进行多键合并，区分未匹配记录和已匹配但成绩缺失的记录。</li>
 <li>构造学生层汇总并完成多表合并。</li>
 <li>导出 Chapter 5–6 使用的分析就绪表。</li>
 </ol>
@@ -36,7 +36,7 @@
 <ol type="1">
 <li>先看输入来源和每项核验是否通过。网络失败时按报错给出的地址和文件名手动保存到当前工作目录。</li>
 <li>合并前分别检查左右表的键是否唯一。</li>
-<li>比较 <code>inner</code> 与 <code>left</code> 的行数，再检查 <code>_merge</code> 和缺失值。</li>
+<li>比较内连接与左连接的行数，再检查 <code>_merge</code> 和缺失值。</li>
 <li>个人成果核验失败时应先修正；需要继续时可把对应开关改为 <code>False</code>。</li>
 </ol>
 <h2 id="提交前检查">提交前检查</h2>
