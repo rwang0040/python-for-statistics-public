@@ -280,7 +280,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZX0sImNvZGUiOiJpbXBv
 <tr class="even">
 <td>各专业有多少学生</td>
 <td>一个分类变量</td>
-<td>频数图</td>
+<td>频数柱形图</td>
 </tr>
 <tr class="odd">
 <td>不同专业的成绩分布是否不同</td>
@@ -533,12 +533,13 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoibWFqb3JfY291bnRzID0gc3R1
 </script>
 </div>
 </section>
-<section id="sns.countplot频数图" class="slide level2">
-<h2><code>sns.countplot()</code>：频数图</h2>
+<section id="sns.countplot频数柱形图" class="slide level2">
+<h2><code>sns.countplot()</code>：频数柱形图</h2>
 <ul>
-<li><code>countplot()</code> 适合展示一个分类变量中各类别的样本数。</li>
+<li>频数柱形图用柱高表示每个类别的样本数。<code>sns.countplot()</code> 会直接统计各类别的频数。</li>
 <li><code>order=</code> 可让类别按教学或统计上的逻辑顺序排列。</li>
-<li>不建议用饼图替代频数图：类别较多时，柱形高度更容易比较。</li>
+<li>类别较多时，比较柱高通常比比较饼图扇区更直观。</li>
+<li>读图时先看纵轴。若柱高表示各专业的平均成绩，这就是均值柱形图。</li>
 </ul>
 <div>
 <div id="pyodide-13" class="exercise-cell">
@@ -662,7 +663,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZmlnLCBheCA9IHBsdC5zdWJw
 <p>使用 <code>student_df</code> 完成：</p>
 <ol type="1">
 <li>为 <code>data_literacy_score</code> 绘制带 KDE 的直方图。</li>
-<li>为 <code>gender</code> 绘制频数图。</li>
+<li>为 <code>gender</code> 绘制频数柱形图。</li>
 <li>绘制不同性别 <code>python_score</code> 的箱线图。</li>
 <li>为每张图写一句描述性结论，避免使用“导致”“证明”等因果性表述。</li>
 </ol>
@@ -680,7 +681,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiIyDlm74gMe+8mmRhdGFfbGl0
 <ul>
 <li>先根据问题和变量类型选图，再开始写代码。</li>
 <li>Matplotlib 负责图形对象与标注控制，Seaborn 负责高层统计图形。</li>
-<li>直方图看数值分布，频数图看类别结构，箱线图和个体点比较组内分布。</li>
+<li>直方图看数值分布，频数柱形图看类别结构，箱线图和个体点比较组内分布。</li>
 <li>图形用于描述和探索，不自动给出显著性或因果结论。</li>
 </ul>
 </section>
@@ -703,7 +704,7 @@ eyJjb250ZW50cyI6W3siY2VsbE5hbWUiOiJweW9kaWRlLTE5IiwiaW5saW5lIjpmYWxzZSwibWV0aG9k
 </div>
 </div>
 <script type="vfs-file">
-WyJhc3NldHMvTm90b1NhbnNDSkstTElDRU5TRS50eHQiLCJhc3NldHMvTm90b1NhbnNDSktzYy1SZWd1bGFyLm90ZiJd
+WyJhc3NldHMiXQ==
 </script>
 </section></section>
     </div>

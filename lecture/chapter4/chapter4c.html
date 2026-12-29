@@ -264,8 +264,8 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZ2VuZGVyX21lYW4gPSBkZi5n
 <h2>常见聚合函数</h2>
 <ul>
 <li><code>mean()</code>：均值</li>
-<li><code>size()</code>：组内总行数</li>
-<li><code>count()</code>：指定列的非缺失数量</li>
+<li><code>size()</code>：记录数统计，包含组内所有行</li>
+<li><code>count()</code>：有效值计数，只统计指定列的非缺失值</li>
 <li><code>sum()</code>：总和</li>
 <li><code>median()</code>：中位数</li>
 <li><code>std()</code>：标准差</li>
@@ -359,11 +359,11 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoic3VtbWFyeSA9IHN1bW1hcnku
 <h1>频数与交叉表</h1>
 
 </section>
-<section id="value_counts" class="slide level2">
-<h2><code>value_counts()</code></h2>
+<section id="value_counts频数统计" class="slide level2">
+<h2><code>value_counts()</code>：频数统计</h2>
 <ul>
 <li><code>value_counts()</code> 用于统计某一列中不同取值出现的次数。</li>
-<li>它非常适合做分类变量的初步检查。</li>
+<li>默认不计缺失值。设置 <code>dropna=False</code> 可以把缺失值也列出来。</li>
 </ul>
 <div>
 <div id="pyodide-9" class="exercise-cell">
@@ -374,11 +374,11 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoicHJpbnQoZGZbXCJnZW5kZXJf
 </script>
 </div>
 </section>
-<section id="pd.crosstab" class="slide level2">
-<h2><code>pd.crosstab()</code></h2>
+<section id="pd.crosstab交叉表与列联表" class="slide level2">
+<h2><code>pd.crosstab()</code>：交叉表与列联表</h2>
 <ul>
-<li>交叉表用于观察两个分类变量的组合分布。</li>
-<li>下例以年龄组为行、性别为列，单元格是该组合的记录数。</li>
+<li>交叉表按行、列展示不同类别的组合。用两个分类变量的<strong>联合频数</strong>填表时，得到的表称为<strong>二维列联表</strong>。</li>
+<li>下例以年龄组为行、性别为列。每个单元格给出同时属于这两个类别的人数。</li>
 <li>交叉表默认略过分组字段缺失的记录。原表有 21 行，其中 2 行的年龄无法分组，所以表中频数合计为 19。</li>
 </ul>
 <div>
@@ -582,7 +582,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiZGYgPSBwZC5yZWFkX2Nzdihc
 <ul>
 <li><code>groupby()</code> 可以从整体统计走向分层统计。</li>
 <li><code>agg()</code> 适合一次生成多个汇总指标。</li>
-<li><code>value_counts()</code> 和 <code>crosstab()</code> 适合观察分类变量分布。</li>
+<li><code>value_counts()</code> 统计单个变量的频数，<code>pd.crosstab()</code> 默认统计类别组合的联合频数。</li>
 <li><code>pivot_table()</code> 用于生成按行列分类的汇总表。</li>
 <li><code>melt()</code> 用于把宽表整理成长表，为后续可视化和建模准备数据。</li>
 </ul>

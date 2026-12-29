@@ -171,8 +171,8 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZX0sImNvZGUiOiJpbXBv
 <h2>本节概览</h2>
 <ul>
 <li>理解为什么真实数据常常分成多张表</li>
-<li>掌握 <code>concat()</code> 与 <code>merge()</code> 的基础用法</li>
-<li>理解单键合并与多键合并</li>
+<li>用 <code>pd.concat()</code> 纵向拼接，用 <code>pd.merge()</code> 按键合并</li>
+<li>区分单键合并与多键合并，理解内连接与左连接</li>
 <li>串联清洗、合并、汇总和导出，并认识单机处理边界</li>
 </ul>
 </section>
@@ -202,21 +202,21 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiaW1wb3J0IHBhbmRhcyBhcyBw
 <section id="主键的直观理解" class="slide level2">
 <h2>主键的直观理解</h2>
 <ul>
-<li>主键是用于识别一条记录的字段。</li>
+<li>主键是能唯一识别一条记录的字段或字段组合。</li>
 <li>如果每个人只出现一次，<code>name</code> 可以作为简单主键。</li>
-<li>如果同一个人在多轮记录中出现，就需要 <code>name + wave</code> 这样的多键。</li>
+<li>如果每人每轮只有一条记录，且姓名能区分不同的人，可以用 <code>name</code> 和 <code>wave</code> 共同识别一条记录。</li>
 </ul>
 </section></section>
 <section>
-<section id="concat纵向合并" class="title-slide slide level1 center">
-<h1><code>concat()</code>：纵向合并</h1>
+<section id="pd.concat表格拼接" class="title-slide slide level1 center">
+<h1><code>pd.concat()</code>：表格拼接</h1>
 
 </section>
-<section id="同结构数据上下拼接" class="slide level2">
-<h2>同结构数据上下拼接</h2>
+<section id="同结构数据的纵向拼接" class="slide level2">
+<h2>同结构数据的纵向拼接</h2>
 <ul>
-<li><code>concat()</code> 常用于把结构相同的多张表纵向合并。</li>
-<li>例如：两个班级、两个批次、两个月份的数据。</li>
+<li><code>pd.concat()</code> 常用于把结构相同的多张表纵向拼接。</li>
+<li>例如，两个班级的表格列名相同，拼接后得到两个班级的全部记录。</li>
 </ul>
 <div>
 <div id="pyodide-3" class="exercise-cell">
@@ -244,7 +244,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiY29tYmluZWQgPSBwZC5jb25j
 </section>
 <section id="小结任务-1" class="slide level2">
 <h2>小结任务 1</h2>
-<p>把 <code>basic</code> 的前 3 行和第 4 到第 6 行纵向合并，并重新生成索引。</p>
+<p>把 <code>basic</code> 的前 3 行和第 4 到第 6 行纵向拼接，并重新生成索引。</p>
 <div>
 <div id="pyodide-5" class="exercise-cell">
 
@@ -255,15 +255,15 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiYmFzaWMgPSBwZC5yZWFkX2Nz
 </div>
 </section></section>
 <section>
-<section id="merge横向合并" class="title-slide slide level1 center">
-<h1><code>merge()</code>：横向合并</h1>
+<section id="pd.merge按键合并" class="title-slide slide level1 center">
+<h1><code>pd.merge()</code>：按键合并</h1>
 
 </section>
 <section id="单键合并" class="slide level2">
 <h2>单键合并</h2>
 <ul>
-<li><code>merge()</code> 用于按共同字段把两张表横向合并。</li>
-<li>如果两张表都有 <code>name</code>，可以按 <code>name</code> 合并。</li>
+<li><code>pd.merge()</code> 按共同字段的值匹配记录。用于匹配的字段称为<strong>连接键</strong>。</li>
+<li>本例按 <code>name</code> 这一个字段匹配两张表，称为<strong>单键合并</strong>。</li>
 </ul>
 <div>
 <div id="pyodide-6" class="exercise-cell">
@@ -274,13 +274,13 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiYmFzaWNfc21hbGwgPSBiYXNp
 </script>
 </div>
 </section>
-<section id="inner-与-left" class="slide level2">
-<h2><code>inner</code> 与 <code>left</code></h2>
+<section id="内连接与左连接" class="slide level2">
+<h2>内连接与左连接</h2>
 <ul>
-<li><code>inner</code>：只保留两张表都能匹配上的记录。</li>
-<li><code>left</code>：保留左表所有记录，右表没有匹配时产生缺失值。</li>
-<li>初学阶段重点掌握这两种。</li>
-<li>本例中，第一轮学习记录只覆盖部分受访者，所以 <code>left</code> 合并后会看到一些缺失值。</li>
+<li><strong>内连接</strong>（<code>how="inner"</code>）只保留匹配成功的记录。</li>
+<li><strong>左连接</strong>（<code>how="left"</code>）保留左表所有记录。未匹配时，来自右表的字段为缺失值。</li>
+<li><code>on</code> 指定按哪些字段匹配，<code>how</code> 决定保留哪些记录。单键和多键合并都可以使用这两种连接方式。</li>
+<li>本例中，第一轮学习记录只覆盖部分受访者，所以左连接后会看到一些缺失值。</li>
 <li><code>tail()</code> 和 <code>head()</code> 相对，用于查看后几行。</li>
 </ul>
 <div>
@@ -314,7 +314,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiYmFzaWMgPSBwZC5yZWFkX2Nz
 <ul>
 <li>如果一个人只有一条记录，<code>name</code> 可能够用。</li>
 <li>如果一个人有第 1 轮、第 2 轮记录，只靠 <code>name</code> 就不够。</li>
-<li>此时应使用 <code>name + wave</code> 共同确定一条记录。</li>
+<li>在本例中，同时匹配 <code>name</code> 和 <code>wave</code>，才能把同一个人同一轮的学习记录和项目记录对应起来。</li>
 </ul>
 <div>
 <div id="pyodide-9" class="exercise-cell">
@@ -485,9 +485,9 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiYmFzaWMgPSBwZC5yZWFkX2Nz
 <h1>课堂练习</h1>
 
 </section>
-<section id="练习-1纵向合并" class="slide level2">
-<h2>练习 1：纵向合并</h2>
-<p>把基本信息表的前 4 行和第 10 到第 13 行纵向合并，并重新生成索引。</p>
+<section id="练习-1纵向拼接" class="slide level2">
+<h2>练习 1：纵向拼接</h2>
+<p>把基本信息表的前 4 行和第 10 到第 13 行纵向拼接，并重新生成索引。</p>
 <div>
 <div id="pyodide-18" class="exercise-cell">
 
@@ -525,10 +525,10 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoibGVhcm5pbmcgPSBwZC5yZWFk
 <section id="本节小结" class="title-slide slide level1 center">
 <h1>本节小结</h1>
 <ul>
-<li><code>concat()</code> 用于同结构数据的纵向合并。</li>
-<li><code>merge()</code> 用于按键横向合并不同信息表。</li>
+<li><code>pd.concat()</code> 用于同结构数据的纵向拼接。</li>
+<li><code>pd.merge()</code> 用于按键合并不同信息表。</li>
 <li>当同一个对象有多轮或多时间点记录时，多键合并很常见。</li>
-<li><code>inner</code> 和 <code>left</code> 是最常用、最需要先掌握的合并方式。</li>
+<li>内连接保留匹配成功的记录，左连接还保留左表中未匹配的记录。</li>
 <li>多表整理后，要检查缺失、生成指标、汇总结果，并在必要时导出。</li>
 </ul>
 </section>

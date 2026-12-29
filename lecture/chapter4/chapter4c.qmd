@@ -123,8 +123,8 @@ print(gender_mean)
 ## 常见聚合函数
 
 * `mean()`：均值
-* `size()`：组内总行数
-* `count()`：指定列的非缺失数量
+* `size()`：记录数统计，包含组内所有行
+* `count()`：有效值计数，只统计指定列的非缺失值
 * `sum()`：总和
 * `median()`：中位数
 * `std()`：标准差
@@ -198,10 +198,10 @@ print(summary)
 
 # 频数与交叉表
 
-## `value_counts()`
+## `value_counts()`：频数统计
 
 * `value_counts()` 用于统计某一列中不同取值出现的次数。
-* 它非常适合做分类变量的初步检查。
+* 默认不计缺失值。设置 `dropna=False` 可以把缺失值也列出来。
 
 ```{pyodide}
 #| edit: true
@@ -209,10 +209,10 @@ print(df["gender_clean"].value_counts())
 print(df["age_group"].value_counts(dropna=False))
 ```
 
-## `pd.crosstab()`
+## `pd.crosstab()`：交叉表与列联表
 
-* 交叉表用于观察两个分类变量的组合分布。
-* 下例以年龄组为行、性别为列，单元格是该组合的记录数。
+* 交叉表按行、列展示不同类别的组合。用两个分类变量的**联合频数**填表时，得到的表称为**二维列联表**。
+* 下例以年龄组为行、性别为列。每个单元格给出同时属于这两个类别的人数。
 * 交叉表默认略过分组字段缺失的记录。原表有 21 行，其中 2 行的年龄无法分组，所以表中频数合计为 19。
 
 ```{pyodide}
@@ -439,7 +439,7 @@ df = pd.read_csv("./data/survey_extended.csv")
 
 * `groupby()` 可以从整体统计走向分层统计。
 * `agg()` 适合一次生成多个汇总指标。
-* `value_counts()` 和 `crosstab()` 适合观察分类变量分布。
+* `value_counts()` 统计单个变量的频数，`pd.crosstab()` 默认统计类别组合的联合频数。
 * `pivot_table()` 用于生成按行列分类的汇总表。
 * `melt()` 用于把宽表整理成长表，为后续可视化和建模准备数据。
 

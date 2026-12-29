@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "applied-stat-64",
-  "sourceCommit": "3fc0f3f40ec328a51e650742aa18bd024427640a",
+  "sourceCommit": "fabe8ed5a2384922cef911780fc1404e5543cd6c",
   "sourceDirty": false,
-  "generatedAt": "2026-12-29T04:56:30.627588Z",
+  "generatedAt": "2026-12-29T09:22:54.120145Z",
   "fileCount": 2070,
   "files": [
     {
@@ -478,13 +478,13 @@
     },
     {
       "path": "lecture/chapter1/chapter1.html",
-      "size": 59797,
-      "sha256": "28aece9a876f7d5c6b42a5a8ecc2a19e1384a2231c7a5d07550b223282821ba4"
+      "size": 60022,
+      "sha256": "633a58a0664dc63b943ac167f7ced1bdeead2e90f81d701d3fbf19f1297f2583"
     },
     {
       "path": "lecture/chapter1/chapter1.qmd",
-      "size": 8605,
-      "sha256": "0f582a1bc7dc8dd6c94a09773097ebfab4f8fb7d07c4e338c767a76e100d95ee"
+      "size": 8771,
+      "sha256": "2072e9b15f598bff3e2b2e3951848becf233b4a75a18d6ded2819ffba949195d"
     },
     {
       "path": "lecture/chapter1/chapter1_files/libs/clipboard/clipboard.min.js",
@@ -1088,8 +1088,8 @@
     },
     {
       "path": "lecture/chapter1/chapter1_inclass.ipynb",
-      "size": 12697,
-      "sha256": "450c5313f8711c4c0b0e7838b33c7628e06acfc9e0588919daafe5856872f180"
+      "size": 12863,
+      "sha256": "980fcd85e552304ecb03fb2c0d010c645b2121fef94dc494b5cd75f4b142def9"
     },
     {
       "path": "lecture/chapter2/chapter2a.html",
@@ -1708,13 +1708,13 @@
     },
     {
       "path": "lecture/chapter2/chapter2b.html",
-      "size": 62458,
-      "sha256": "ddecd96fb7eaf01e3b5ff173f73207baf2b7cd8917f3d8926b4d96558c964eb2"
+      "size": 62756,
+      "sha256": "59dfd31041459251bf91f63bde2440ceba67c4fa48d6d986b673bfafdfea289b"
     },
     {
       "path": "lecture/chapter2/chapter2b.qmd",
-      "size": 7411,
-      "sha256": "1a45e6b29b899be8880df5840490a120f4e080fa8edaaadb11c8f99ef7ecd7e1"
+      "size": 7688,
+      "sha256": "e4518394e0f21c2c65bfe8a1bf3e281cb25b6e028549e834ca128795dd561fca"
     },
     {
       "path": "lecture/chapter2/chapter2b_files/libs/clipboard/clipboard.min.js",
@@ -2318,8 +2318,8 @@
     },
     {
       "path": "lecture/chapter2/chapter2b_inclass.ipynb",
-      "size": 12352,
-      "sha256": "0e61d7acc485483e5ebcb1a2d1494ca978dc6b281355d5bdf987ae5c7330e55f"
+      "size": 12629,
+      "sha256": "6fc0f0b064d006eeb336cdebd9a70d8387a06d8487954c7f98e3ebd1c6dea517"
     },
     {
       "path": "lecture/chapter2/chapter2c.html",
@@ -4168,13 +4168,13 @@
     },
     {
       "path": "lecture/chapter3/chapter3b.html",
-      "size": 65446,
-      "sha256": "fac4b4420aaee94786b76351bbce69c6bbb934bdb7b3ba1d8f925fb57bc84dd8"
+      "size": 65467,
+      "sha256": "edc333b0be978caf1ef16b273bcb60cd4251859a53147f8f143833faa1f2db00"
     },
     {
       "path": "lecture/chapter3/chapter3b.qmd",
-      "size": 10985,
-      "sha256": "1cccfe95a5dde8b1f221673037c4fd57bc6e0d4f5013fa52eb84318f7034ce75"
+      "size": 11006,
+      "sha256": "46de89db9519acda2e3b9b8042a6d6fc0e4dacf6de4de5c14b60cf809701e7fe"
     },
     {
       "path": "lecture/chapter3/chapter3b_files/libs/clipboard/clipboard.min.js",
@@ -4778,8 +4778,8 @@
     },
     {
       "path": "lecture/chapter3/chapter3b_inclass.ipynb",
-      "size": 17245,
-      "sha256": "e6eec52de4c070c6ccf282696e39b8c46759adcfe77193826f41a34c4e5d161f"
+      "size": 17266,
+      "sha256": "4591a9183a47e0e64aeb306bb93a55a5071842b9df8383af5867c13ce56f074f"
     },
     {
       "path": "lecture/chapter3/chapter3c.html",
@@ -6628,13 +6628,13 @@
     },
     {
       "path": "lecture/chapter4/chapter4c.html",
-      "size": 70647,
-      "sha256": "bde571917ea30f9878021c1f23d7e36782c11d40825ad0820504170b96316354"
+      "size": 70983,
+      "sha256": "e10d6fb4106b531e8bc8a51c1d82fdd42598430dfc30373e79529be2ee7aa654"
     },
     {
       "path": "lecture/chapter4/chapter4c.qmd",
-      "size": 12533,
-      "sha256": "a940312f4ebd8214833f503b112d7f91eb6b94bf52b66f6ecebcffafbe9cc7b8"
+      "size": 13247,
+      "sha256": "66902137063af5e0740e13fdfba06d3d8a88c9a225399c0751fb9f305a63ce20"
     },
     {
       "path": "lecture/chapter4/chapter4c_files/libs/clipboard/clipboard.min.js",
@@ -7238,18 +7238,18 @@
     },
     {
       "path": "lecture/chapter4/chapter4c_inclass.ipynb",
-      "size": 18661,
-      "sha256": "7a148f766d87ac5a6af780be13196ede64bf7aaeec5fedda1de257143c781269"
+      "size": 19323,
+      "sha256": "a290f3f8c0a5551cde1feb235ff04272551281b6c0cb55adbd757054afa979f4"
     },
     {
       "path": "lecture/chapter4/chapter4d.html",
-      "size": 69374,
-      "sha256": "3590654557e5d1e82dadeea848dc0f9459e31d00eb2e4561a1860a4a59a7152b"
+      "size": 69831,
+      "sha256": "abeb61d408d680fa5506279280bf2a536e18d6918fb13c213b5c7735db57342b"
     },
     {
       "path": "lecture/chapter4/chapter4d.qmd",
-      "size": 13352,
-      "sha256": "c35b2351f5a05e686e5aff7e0d09e5bcf7a324b7ae9ad33ea935d8fae714da07"
+      "size": 13763,
+      "sha256": "7248a88ac952ede1c6d3938d1635d8d45b7e98561da7f8d60323e1d19331d5be"
     },
     {
       "path": "lecture/chapter4/chapter4d_files/libs/clipboard/clipboard.min.js",
@@ -7853,8 +7853,8 @@
     },
     {
       "path": "lecture/chapter4/chapter4d_inclass.ipynb",
-      "size": 18859,
-      "sha256": "851ccd9108d01e016e0373abc65dd52068b75dea88a09a1ec74658f6bc7b2d35"
+      "size": 19662,
+      "sha256": "66f243bd1894c12ee27ab3a487f02b5d4648d2bf496efaf0d3133e41460fd318"
     },
     {
       "path": "lecture/chapter4/data/learning_records.csv",
@@ -7883,13 +7883,13 @@
     },
     {
       "path": "lecture/chapter5/chapter5a.html",
-      "size": 79749,
-      "sha256": "a4576d5fa40470fec4a8defc2ad040c6ffcd2ec34b02ef917256f83bf6737738"
+      "size": 79831,
+      "sha256": "528bbbdd4c6056c6e5495d36f65c467b125ca4825ab23ddc73514617f58d9478"
     },
     {
       "path": "lecture/chapter5/chapter5a.qmd",
-      "size": 19005,
-      "sha256": "65231f70a9c870baa10caf743416f7b7c3fdeb0680aea82bf4819e687a4e89fc"
+      "size": 19151,
+      "sha256": "d7c8837ec4358499d295512b744ba6e04128f8379565cd934197418fda52996c"
     },
     {
       "path": "lecture/chapter5/chapter5a_files/libs/clipboard/clipboard.min.js",
@@ -8493,8 +8493,8 @@
     },
     {
       "path": "lecture/chapter5/chapter5a_inclass.ipynb",
-      "size": 23849,
-      "sha256": "00aa3be09b8b808b45e8e0ec795cdc9afb91071b9dad0e37e493acb1efe3758e"
+      "size": 23995,
+      "sha256": "6c0853306411241e7f8269b34547be899038a8dc2e21ff9eadc55c1f8398ac68"
     },
     {
       "path": "lecture/chapter5/chapter5b.html",
