@@ -39,6 +39,8 @@ conda activate pythonBasic
 - 实验课：打开 `lab/applied-stat-64/chapter*/` 中对应的 `_inclass.ipynb`。
 - 实验前：阅读同目录下相应的 `_prelab_card.md`。
 
+单独下载第四至六章课堂 Notebook 时，先运行开头的数据准备单元。它会在 `data/` 中补齐缺少的课堂 CSV。第五、六章课堂数据与实验数据的文件名可能相同，样本和类别标签有所不同。请保留各自的目录结构。E13–E16 若在当前目录识别出同名课堂样本，会保留原文件，改用 `lab_data/` 中的实验文件，缺少时需要联网下载。
+
 从仓库根目录启动 JupyterLab，可以让实验 Notebook 的路径判断和成果衔接保持一致：
 
 ```powershell
